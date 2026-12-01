@@ -119,6 +119,8 @@ kramdown:
 # Includes & excludes
 include: ['_pages']
 exclude:
+  - AGENTS.md
+  - CLAUDE.md
   - bin
   - Gemfile
   - Gemfile.lock
